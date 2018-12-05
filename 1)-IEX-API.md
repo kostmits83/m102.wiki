@@ -68,3 +68,9 @@ Examples that shows a connection to the tops channel and a subscribtion to snap,
 
 `// Disconnect from the channel`
 `socket.on('disconnect', () => console.log('Disconnected.'))`
+
+##### Uptime
+The IEX API cannot guarantee 100% uptime, but we strive to be highly available. If we do have downtime, we’ll tweet information from @IEXstatus.
+
+##### Usage
+To provide the best experience for all our users, we monitor for suspicious activity and overload. We reserve the right to revoke access to anyone who abuses the IEX API. We throttle endpoints by IP, but you should be able to achieve over 100 requests per second.
