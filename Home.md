@@ -32,6 +32,6 @@ The aim of this project is to build an API application and for that it was chose
 
 #### [8) License](https://github.com/kostmits83/m102/wiki/8.-License)
 
-#### [9) Security](https://github.com/kostmits83/m102/wiki/9)-Security)
+#### [9) Security](https://github.com/kostmits83/m102/wiki/9.-Security)
 
 #### [10) Acknowledgments](https://github.com/kostmits83/m102/wiki/Acknowledgements)
