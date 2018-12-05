@@ -10,19 +10,19 @@ The aim of this project is to build an API application and for that it was chose
 
 ***
 
-### Table Of Contents
-#### [1) IEX API](#heading)
+### Table of Contents
+#### [1) IEX API](https://github.com/kostmits83/m102/wiki/1.-IEX-API)
   * #### [1.1) Getting started ](#sub-heading)
   * #### [1.2) API UseCases  ](#sub-heading)
 
-#### [2) Technologies](#heading)
+#### [2) Technologies](https://github.com/kostmits83/m102/wiki/2.-Build-WIth)
   * #### [2.1) Yii, PHP framework]()
   * #### [2.2) Bootstrap, FrontEnd framework]()
   * #### [2.3) SASS, CSS preprocessor]()
 
-#### [3) Interactions between front-end, back-end and the API]()
+#### [3) Interactions between front-end, back-end and the API](https://github.com/kostmits83/m102/wiki/3.-Interactions)
  
-#### [4) Team management & collaboration tools]()
+#### [4) Team management & collaboration tools](https://github.com/kostmits83/m102/wiki/4.-Team-management-&-collaboration)
 
 #### [5) System requirements]()
 
