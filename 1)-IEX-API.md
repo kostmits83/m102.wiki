@@ -2,7 +2,7 @@
 
 is a set communication protocols and tools for building software. In general terms, it is a set of clearly defined methods of communication among various components. A good API makes it easier to develop a computer program by providing all the building blocks, which are then put together by the programmer.
 
-An API may be for a web-based system, operating system, database system, computer hardware, or software library.
+An API may be for a web-based system or operating system, database system, computer hardware or software library.
 
 APIs as a way to serve your customers
 You’ve probably heard of companies packaging APIs as products. For example, Weather Underground sells access to its weather data API.
@@ -16,9 +16,48 @@ Alternatively, your browser can often send an API request directly to Google’s
 **_We chose a web API for stock markets and exchange._ - IEX API**
 
 ### IEX API 
-is a set of services designed for developers and engineers that are functioning and surrounding the **IEX stock exchange** (For further explanation how the stock market works see [www.iextrading.com](http://www.iextrading.com)). The API can be used to build both high-quality or prototype application and services.
+is a free and reliable set of services designed for developers and engineers that are functioning and surrounding the **IEX stock exchange** (For further explanation how the stock market works see [www.iextrading.com](http://www.iextrading.com)). The API can be used to build both high-quality or prototype application and services.
 
-#### 1.1) Getting started
+**Features of IEX API**
+
+1. **Active-Active**
+Multiple copies of every IEX server to ensure high availability and to protect against regional failures.
+
+2. **Redundant**
+5 datacenters with multiple DNS providers.
+
+3. **Auto-Scaling**
+Scaling of servers on-demand based on custom metrics.
+
+**Performance measures**
+
+* 99.981% web uptime.
+
+* 100% database uptime.
+
+* 3.5 million messages per second peak & Data loss protection
+
+* 262 TB data transfered per month
+
+* RegSCI System that regulates the API for the highest level of integrity, resiliancy, and security.
+
+* Google Cloud. High performance, scale, and reliability ensured by Google, LLC.
+
+* We developed and patented multiple ways to ensure data integrity.
+
+* 1.1 trillion database records with 72 TB database size
+
+* 600,000 queries per second peak
+
+* Redis caching: 180 K average operations per second
+
+* 10.51 B operations per day
+
+More about IEX API at **[www.IEXtrading.com/Developer/](https://iextrading.com/developer/).**
+
+***
+
+### 1.1) Getting started
 
 ##### Authentication
 The IEX API is currently open and does not require authentication to access its data.
@@ -26,7 +65,8 @@ The IEX API is currently open and does not require authentication to access its 
 ##### Endpoints
 All endpoints are prefixed with: https://api.iextrading.com/1.0
 We support JSONP for all endpoints.
-SSL
+
+##### SSL
 We provide a valid, signed certificate for our API methods. Be sure your connection library supports HTTPS with the SNI extension.
 
 ##### HTTP methods
@@ -42,7 +82,7 @@ Be sure to url-encode the values you pass to your parameter.
 Filter results
 All HTTP request endpoints support a filter parameter to return a subset of data. Pass a comma-delimited list of field names to filter. Field names are case-sensitive and are found in the Reference section of each endpoint.
 
-Example: ?filter=symbol,volume,lastSalePrice will return only the three fields specified.
+Example: `?filter=symbol,volume,lastSalePrice will return only the three fields specified.`
 
 ##### WebSockets
 WebSocket support is limited at this time to Node.js server clients and socket.io browser clients. We use socket.io for our WebSocket server. The WebSocket examples in our documentation assume a socket.io browser client is being used. We’re planning to rewrite our WebSocket server for broader support.
@@ -69,8 +109,7 @@ Examples that shows a connection to the tops channel and a subscribtion to snap,
 `// Disconnect from the channel`
 `socket.on('disconnect', () => console.log('Disconnected.'))`
 
-##### Uptime
-The IEX API cannot guarantee 100% uptime, but we strive to be highly available. If we do have downtime, we’ll tweet information from @IEXstatus.
-
 ##### Usage
 To provide the best experience for all our users, we monitor for suspicious activity and overload. We reserve the right to revoke access to anyone who abuses the IEX API. We throttle endpoints by IP, but you should be able to achieve over 100 requests per second.
+
+Changelog and other relevant information can be found at [www.iextrading.com/developer/docs/#changelog](https://iextrading.com/developer/docs/#changelog)
