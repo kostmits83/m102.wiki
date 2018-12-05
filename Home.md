@@ -24,14 +24,14 @@ The aim of this project is to build an API application and for that it was chose
  
 #### [4) Team management & collaboration tools](https://github.com/kostmits83/m102/wiki/4.-Team-management-&-collaboration)
 
-#### [5) System requirements]()
+#### [5) System requirements](https://github.com/kostmits83/m102/wiki/5.-System-requirements)
 
-#### [6) Versioning]()
+#### [6) Versioning](https://github.com/kostmits83/m102/wiki/6.-Versioning)
 
-#### [7) Authors]()
+#### [7) Authors](https://github.com/kostmits83/m102/wiki/7.-Authors)
 
-#### [8) License]()
+#### [8) License](https://github.com/kostmits83/m102/wiki/8.-License)
 
-#### [9) Security]()
+#### [9) Security](https://github.com/kostmits83/m102/wiki/9)-Security)
 
-#### [10) Acknowledgments]()
+#### [10) Acknowledgments](https://github.com/kostmits83/m102/wiki/Acknowledgements)
