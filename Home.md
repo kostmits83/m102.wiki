@@ -15,7 +15,7 @@ The aim of this project is to build an API application and for that it was chose
   * #### [1.1) Getting started ](#sub-heading)
   * #### [1.2) API UseCases  ](#sub-heading)
 
-#### [2) API Was Build With](#heading)
+#### [2) Technologies](#heading)
   * #### [2.1) Yii, PHP framework]()
   * #### [2.2) Bootstrap, FrontEnd framework]()
   * #### [2.3) SASS, CSS preprocessor]()
