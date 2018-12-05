@@ -15,7 +15,9 @@ Alternatively, your browser can often send an API request directly to Google’s
 
 **_We chose a web API for stock markets and exchange._ - IEX API**
 
-### IEX API 
+***
+
+### 1) IEX API 
 is a free and reliable set of services designed for developers and engineers that are functioning and surrounding the **IEX stock exchange** (For further explanation how the stock market works see [www.iextrading.com](http://www.iextrading.com)). The API can be used to build both high-quality or prototype application and services.
 
 **Features of IEX API**
@@ -109,7 +111,9 @@ Examples that shows a connection to the tops channel and a subscribtion to snap,
 `// Disconnect from the channel`
 `socket.on('disconnect', () => console.log('Disconnected.'))`
 
-##### Usage
+##### Usages
 To provide the best experience for all our users, we monitor for suspicious activity and overload. We reserve the right to revoke access to anyone who abuses the IEX API. We throttle endpoints by IP, but you should be able to achieve over 100 requests per second.
+
+***
 
 Changelog and other relevant information can be found at [www.iextrading.com/developer/docs/#changelog](https://iextrading.com/developer/docs/#changelog)
