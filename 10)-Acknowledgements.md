@@ -1,0 +1,1 @@
+> The team thanks to the supervisors at the [Alexander Technological Educational Institute of Thessaloniki](www.teithe.gr) and specifically Dan Šilhavý acknowledges the opportunity of studying abroad due to Erasmus+ programme.
