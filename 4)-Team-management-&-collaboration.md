@@ -6,7 +6,7 @@
 
 Project management is available here: [https://app.asana.com/0/885036296387213/885036296387213](https://app.asana.com/0/885036296387213/885036296387213).
 
-GitHub reposition is public too.
+GitHub repository is public too.
 
 ***
 **Asana** is a free web and mobile application designed to help teams organise, track, and manage work.
