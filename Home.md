@@ -13,12 +13,12 @@ The aim of this project is to build an API application and for that we have chos
 ### Table of Contents
 #### [1) IEX API](https://github.com/kostmits83/m102/wiki/1.-IEX-API)
   * #### [1.1) Getting started ](https://github.com/kostmits83/m102/wiki/1.-IEX-API#11-getting-started)
-  * #### [1.2) API UseCases ](#sub-heading)
+  * #### [1.2) API UseCases ](https://github.com/kostmits83/m102/wiki/1.-IEX-API#usages)
 
 #### [2) Technologies](https://github.com/kostmits83/m102/wiki/2.-Build-WIth)
-  * #### [2.1) Yii, PHP framework]()
-  * #### [2.2) Bootstrap, FrontEnd framework]()
-  * #### [2.3) SASS, CSS preprocessor]()
+  * #### [2.1) Yii, PHP framework](https://github.com/kostmits83/m102/wiki/2.-Build-With#21-yii)
+  * #### [2.2) Bootstrap, FrontEnd framework](https://github.com/kostmits83/m102/wiki/2.-Build-With#22-bootstrap)
+  * #### [2.3) SASS, CSS preprocessor](https://github.com/kostmits83/m102/wiki/2.-Build-With#3-sass-css-preprocessor)
 
 #### [3) Interactions between front-end, back-end and the API](https://github.com/kostmits83/m102/wiki/3.-Interactions)
   * #### [3.1) Components](https://github.com/kostmits83/m102/wiki/3.-Interactions#31-components-of-the-application)
