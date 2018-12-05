@@ -6,7 +6,7 @@
 
 _This project is for the graduate course in MSc. under the supervision of Dr. Michaelis Salampasis. It is developed by a team of 3: **Konstantinos Mitsarakis** (GR), **Charis Vairlis** (GR) and **Dan Šilhavý** (CZ)._ 
 
-The aim of this project is to build an API application and for that it was chosen the IEX ([Investors Exchange](https://iextrading.com)) technology.
+The aim of this project is to build an API application and for that we have chosen the IEX ([Investors Exchange](https://iextrading.com/developer/) API solution.
 
 ***
 
