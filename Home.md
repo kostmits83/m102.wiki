@@ -4,7 +4,7 @@
 ![Build](https://img.shields.io/scrutinizer/build/g/filp/whoops.svg)
 ![License](https://poser.pugx.org/pugx/badge-poser/license?format=flat)
 
-_This project is for the graduate course in MSc. under the supervision of Dr. Michaelis Salampasis. It is developed by a team of 3: **Konstantinos Mitsarakis** (GR), **Χάρης Βαϊρλής** (GR) and **Dan Šilhavý** (CZ)._ 
+_This project is for the graduate course in MSc. under the supervision of Dr. Michaelis Salampasis. It is developed by a team of 3: **Konstantinos Mitsarakis** (GR), **Charis Vairlis** (GR) and **Dan Šilhavý** (CZ)._ 
 
 The aim of this project is to build an API application and for that it was chosen the IEX ([Investors Exchange](https://iextrading.com)) technology.
 
