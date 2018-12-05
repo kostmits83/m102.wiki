@@ -1,0 +1,1 @@
+> This software was build to prevent or anticipate cross-fires attacks, sql injections, spam-bots and other relevant threats.
