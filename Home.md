@@ -20,20 +20,18 @@ The aim of this project is to build an API application and for that it was chose
   * #### [2.2) Bootstrap, FrontEnd framework]()
   * #### [2.3) SASS, CSS preprocessor]()
 
-#### [3) Interactions Analysis How API, frontend, backend interact all together architecturally]()
+#### [3) Interactions between front-end, back-end and the API]()
  
 #### [4) Collaboration tools]()
 
 #### [5) System requirements and task assignment]()
 
-#### [6) Contributing]()
+#### [6) Versioning]()
 
-#### [7) Versioning]()
+#### [7) Authors]()
 
-#### [8) Authors]()
+#### [8) License]()
 
-#### [9) License]()
+#### [9) Security]()
 
-#### [10) Security]()
-
-#### [11) Acknowledgments]()
+#### [10) Acknowledgments]()
