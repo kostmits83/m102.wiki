@@ -1,8 +1,9 @@
 ### Collaboration Tools:
 
-* Asana
-* Slack
-* GitHub
+* **Asana** / Project management system
+* **Slack** / Communication tool
+* **GitHub** / Versioning and hosting
+* **Goole Drive** / Goole presentation
 
 Project management is available here: [https://app.asana.com/0/885036296387213/885036296387213](https://app.asana.com/0/885036296387213/885036296387213).
 
