@@ -1,4 +1,4 @@
-#  Stock Exchange Web API Application 
+#  Stock Exchange Web API 
 ### School project for Software Engineering of Web Applications | [Α.Τ.Ε.Ι. Θεσσαλονίκης](https://www.teithe.gr)
 
 ![Build](https://img.shields.io/scrutinizer/build/g/filp/whoops.svg)
