@@ -22,7 +22,7 @@ The aim of this project is to build an API application and for that it was chose
 
 #### [3) Interactions between front-end, back-end and the API]()
  
-#### [4) Collaboration tools]()
+#### [4) Team management & collaboration tools]()
 
 #### [5) System requirements and task assignment]()
 
