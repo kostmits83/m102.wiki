@@ -24,7 +24,7 @@ The aim of this project is to build an API application and for that it was chose
  
 #### [4) Team management & collaboration tools]()
 
-#### [5) System requirements and task assignment]()
+#### [5) System requirements]()
 
 #### [6) Versioning]()
 
